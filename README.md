@@ -24,7 +24,7 @@ Like a shinobi on a never-ending journey, I'm constantly learning, experimenting
 
 ---
 
-### ⚔️ My Technical Jutsu
+### ⚔️ Technologies & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,python,js,react,nodejs,html,css,tailwind,qt,fastapi,firebase,git,github&theme=dark" alt="Technology icons" />
@@ -32,19 +32,31 @@ Like a shinobi on a never-ending journey, I'm constantly learning, experimenting
 
 ---
 
-### 🏯 My Missions — Projects
+### 🏯 Featured Missions
 
-| Project | Repository |
-| --- | --- |
-| 🔒 DeadLock-Guard | [Explore](https://github.com/roya530/DeadLock-Guard) |
-| 🎬 Movie Application | [Explore](https://github.com/roya530/Movie-Application) |
-| ✅ To-Do List | [Explore](https://github.com/roya530/To-Do-List) |
-| 🌐 Portfolio Website | [Explore](https://github.com/roya530/potfolio-website) |
-| 📚 Data Structures | [Explore](https://github.com/roya530/DataStructures) |
-| 🗄️ Database System | [Explore](https://github.com/roya530/DatabsaeSystem) |
-| 💻 Object-Oriented Programming | [Explore](https://github.com/roya530/OOP) |
-| 🧩 Discrete Structures | [Explore](https://github.com/roya530/DiscreteStructures) |
-| ⚙️ Computer Organization & Assembly | [Explore](https://github.com/roya530/Semester-3-COAL) |
+| Project | What it is | Repository |
+| --- | --- | --- |
+| 🔒 **DeadLock-Guard** | Operating-systems project focused on deadlock detection and recovery. | [Explore](https://github.com/roya530/DeadLock-Guard) |
+| 🌐 **CollabNet** | Collaborative platform project connecting students and organizations. | [Explore](https://github.com/MaheenZahra-hub/CollabNet) |
+| 🎬 **Movie Application** | Movie browsing application. | [Explore](https://github.com/roya530/Movie-Application) |
+| ✅ **To-Do List** | Task-management application. | [Explore](https://github.com/roya530/To-Do-List) |
+| 🌐 **Portfolio Website** | Personal portfolio website. | [Explore](https://github.com/roya530/potfolio-website) |
+
+### 📚 Other Missions
+
+- [Data Structures](https://github.com/roya530/DataStructures)
+- [Database System](https://github.com/roya530/DatabsaeSystem)
+- [Object-Oriented Programming](https://github.com/roya530/OOP)
+- [Discrete Structures](https://github.com/roya530/DiscreteStructures)
+- [Computer Organization & Assembly](https://github.com/roya530/Semester-3-COAL)
+
+---
+
+### 🐍 Contribution Journey
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/roya530/roya530/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
+</p>
 
 ---
 
@@ -59,8 +71,6 @@ while (alive) {
     repeat();
 }
 ```
-
----
 
 <p align="center">
   <strong>Believe in yourself. Never give up.</strong><br />
