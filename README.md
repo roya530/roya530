@@ -1,5 +1,9 @@
 <!-- 🍥 Naruto-inspired profile README -->
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/roya530/roya530/main/assetsshinobi-banner.jpg.jpg" alt="Roya Haroon Naruto-inspired shinobi banner" width="100%" />
+</p>
+
 <h1 align="center">🍥 Roya Haroon | The Shinobi Developer</h1>
 
 <p align="center">
